@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.28-3",
-  "download_url": "https://github.com/adokondo/rakuraku-receipt-assistant-updates/releases/download/v2026.11.28-3/receipt-assistant-macos-arm64.zip",
-  "sha256": "a5bb5709b20fdd462e1ee1b1ef342efe4e2fe7a68779e2f21fd2f24059a5f5a1",
-  "archive_size": 246775037,
+  "version": "2026.12.10-2",
+  "download_url": "https://github.com/adokondo/rakuraku-receipt-assistant-updates/releases/download/v2026.12.10-2/receipt-assistant-macos-arm64.zip",
+  "sha256": "05fb2baf72ffc8db7b28be8cfd9c5c6c345c1ccb84721a2e18b5957b8d27eb40",
+  "archive_size": 246776226,
   "bundle_id": "jp.codex.rakuraku-receipt-assistant.keychain-setup"
 }
